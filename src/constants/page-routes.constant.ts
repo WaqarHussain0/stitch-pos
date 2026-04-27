@@ -1,0 +1,16 @@
+const PAGE_ROUTES = {
+  // landing page
+  home: "/",
+
+  // Auth Routes
+  login: "/login",
+  register: "/register",
+  forgotPassword: "forgot-password",
+
+  // Authenticated Routes
+  dashboard: "/dashboard",
+  items: "/items",
+  profile: "/profile",
+};
+
+export default PAGE_ROUTES;
